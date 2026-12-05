@@ -42,6 +42,14 @@ resource "aws_security_group" "mate-aws-grafana-lab" {
   name = "mate-aws-grafana-lab"
   vpc_id = var.vpc_id
 
+  ingress {
+    description = "Grafana UI"
+    from_port   = 3000
+    to_port     = 3000
+    protocol    = "tcp"
+    cidr_blocks = ["0.0.0.0/0"]
+  }
+
   tags = {
     Name = "mate-aws-grafana-lab"
   }
