@@ -1,1 +1,1 @@
-vpc_id = ""
+vpc_id = "vpc-0504404e992ec1dfe"
